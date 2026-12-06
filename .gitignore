@@ -7,3 +7,4 @@ trial_schemas_ratio_*.csv
 *.blend1
 *.blend2
 __pycache__/
+*.py~
