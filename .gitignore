@@ -1,0 +1,6 @@
+export/
+output/
+training_session_config/
+trial_setups/
+reward.ogg
+training_schemas_ratio_*.csv
