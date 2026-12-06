@@ -12,3 +12,5 @@ One possibility is to do both sequentally within a day (30min ON -> 30min open a
 Perhaps a better way is to have multiple test days, and do one type of test per day but alternating ON and OFF between days. e.g., mouse 1: day1: 30min ON -> 30min open arena, day2: 30min OFF -> 30min open arena, ...; mouse 2: day1: 30min OFF -> 30min open arena, day2: 30min ON -> 30min open arena, ...
 
 One thought on training session design: probe trials should be excluded, because they are identical to unrewarded trials on test days, and they may introduce a memory that 'reward will reappear after some probe trials' and this can affect our results.
+
+## TODO: Fix total_trial issue in the csv generated for test days
